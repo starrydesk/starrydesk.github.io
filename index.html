@@ -23,6 +23,7 @@
       --accent-subtle: rgba(56, 139, 253, 0.12);
       --green: #3fb950;
       --js-yellow: #f1e05a;
+      --python-blue: #3572a5;
       --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", Helvetica, Arial, sans-serif;
       --font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
     }
@@ -317,6 +318,10 @@
         0 0 22px rgba(56, 139, 253, 0.12);
     }
 
+    .project-card + .project-card {
+      margin-top: 16px;
+    }
+
     .project-header {
       display: flex;
       align-items: flex-start;
@@ -410,6 +415,10 @@
       border-radius: 50%;
       background-color: var(--js-yellow);
       flex-shrink: 0;
+    }
+
+    .lang-dot--python {
+      background-color: var(--python-blue);
     }
 
     .meta-tag {
@@ -766,6 +775,33 @@
           <span class="meta-tag">Tampermonkey</span>
           <span class="meta-tag">Chrome MV3</span>
           <span class="meta-path">github.com/starrydesk/github-zh-cn</span>
+        </div>
+      </a>
+      <a class="project-card" href="https://starrydesk.github.io/citepeg/" target="_blank" rel="noopener noreferrer">
+        <div class="project-header">
+          <div class="project-title-wrap">
+            <svg class="repo-icon" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+              <path d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8ZM5 12.25a.25.25 0 0 1 .25-.25h3.5a.25.25 0 0 1 .25.25v3.25a.25.25 0 0 1-.4.2l-1.45-1.087a.249.249 0 0 0-.3 0L5.4 15.7a.25.25 0 0 1-.4-.2Z"/>
+            </svg>
+            <h3 class="project-name">CitePeg · 引锚</h3>
+            <span class="repo-badge">citepeg</span>
+          </div>
+          <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M7 17L17 7"/>
+            <path d="M8 7h9v9"/>
+          </svg>
+        </div>
+        <p class="project-desc-zh">本地优先的学术写作与 PDF 证据锚定工作台——先有证据，再落正文，证据不足明确拒答，支持纯净 DOCX / CSL 导出。</p>
+        <p class="project-desc-en">Local-first academic writing &amp; PDF evidence-anchoring workbench for Windows. Evidence first, prose second.</p>
+        <div class="project-meta">
+          <span class="meta-item">
+            <span class="lang-dot lang-dot--python" aria-hidden="true"></span>
+            <span>Python</span>
+          </span>
+          <span class="meta-tag">React</span>
+          <span class="meta-tag">SQLite</span>
+          <span class="meta-tag">AGPL-3.0</span>
+          <span class="meta-path">github.com/starrydesk/citepeg</span>
         </div>
       </a>
     </section>
